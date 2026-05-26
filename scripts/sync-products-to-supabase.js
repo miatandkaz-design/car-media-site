@@ -123,7 +123,7 @@ async function main() {
 
   if (!url || !key) {
     console.error(
-      "NEXT_PUBLIC_SUPABASE_URL と NEXT_PUBLIC_SUPABASE_ANON_KEY を .env.local に設定してください。",
+      "NEXT_PUBLIC_SUPABASE_URL と SUPABASE_SERVICE_ROLE_KEY（ローカルは .env.local、CI は GitHub Secrets）を設定してください。",
     );
     process.exit(1);
   }

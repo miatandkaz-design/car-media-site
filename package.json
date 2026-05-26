@@ -9,6 +9,7 @@
     "lint": "eslint",
     "scrape:hks": "node scripts/scrape-hks-products.js",
     "scrape:nd-oem": "node scripts/scrape-nd-autoexe-mazda.js",
+    "scrape:all": "npm run scrape:nd-oem && npm run scrape:hks",
     "sync:products": "node scripts/sync-products-to-supabase.js",
     "backfill:products": "node scripts/backfill-product-meta.js"
   },
